@@ -270,6 +270,29 @@
   }
   footer p { font-size: .72rem; text-align: center; color: var(--text-muted); }
 
+  .cv-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .65rem 1rem;
+    align-items: center;
+    margin: 0 auto;
+    max-width: 76rem;
+    padding: 1.25rem clamp(1rem, 4vw, 2.5rem) 0;
+  }
+  .cv-options-title { font-size: .9rem; font-weight: 600; }
+  .cv-options a {
+    display: inline-block;
+    padding: .55rem .85rem;
+    border: 1px solid #706825;
+    border-radius: 9999px;
+    color: #262626;
+    font-size: .9rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .cv-options a:hover { background: #f5df4d; }
+  .cv-options a:focus-visible { outline: 2px solid #262626; outline-offset: 3px; }
+  @media print { .cv-options { display: none; } }
   @media print {
     @page { size: A4; margin: 0; }
 
@@ -323,7 +346,7 @@
 </head>
 <body>
 
-<button class="download-btn" onclick="window.print()">↓ Download PDF</button>
+<button class="download-btn" onclick="window.print()">↓ Print UX CV</button>
 
 <header>
   <div class="header-band">
@@ -347,6 +370,12 @@
     </div>
   </div>
 </header>
+
+<nav class="cv-options" aria-label="CV downloads">
+  <span class="cv-options-title">Download a CV</span>
+  <a href="cv.pdf" download>UX &amp; Product Design (PDF)</a>
+  <a href="aly-wheale-support-admin-cv.pdf" download>Support &amp; Admin (PDF)</a>
+</nav>
 
 <div class="body-grid">
 
