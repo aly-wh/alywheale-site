@@ -1,0 +1,52 @@
+:root{color-scheme:light;--paper:#f7f6f3;--ink:#232326;--sub:#4e4d54;--line:#d7d4cd;--accent:#f5df4d;--accent-hover:#e8d040;--charcoal:#2f2f33;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 Outfit,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:3px solid #785c00;outline-offset:4px}
+.shell{width:min(100% - 2.5rem,66rem);margin-inline:auto}
+.site-header{background:var(--charcoal);color:var(--white);border-bottom:.35rem solid var(--accent);overflow:visible}
+.site-header a:focus-visible,.site-header button:focus-visible{outline-color:var(--accent)}
+.site-top{padding-block:1.1rem;display:flex;flex-wrap:wrap;gap:.75rem 1.6rem;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff40}
+.site-wordmark{font-weight:700;text-decoration:none}
+.site-nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.15rem;margin:0;padding:0;list-style:none}
+.site-nav [aria-current="page"]{color:var(--accent);font-weight:600}
+.site-intro{padding-block:clamp(2.3rem,6vw,4.5rem)}
+.site-kicker{color:var(--accent);font-size:.875rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0 0 .75rem}
+.site-title{font:700 clamp(2.4rem,6vw,4.2rem)/1.04 Outfit,system-ui,sans-serif;letter-spacing:-.045em;max-width:16ch;margin:0 0 1rem;color:var(--white)}
+.site-lead{max-width:56ch;color:#eeedf0;font-size:1.13rem;margin:0}
+.site-meta,.site-contact{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem}
+.site-meta{margin:1.15rem 0 0}
+.site-contact{font-size:.95rem;margin:1.15rem 0 0}
+.site-pill{display:inline-block;padding:.3rem .75rem;border:1px solid #ffffff55;border-radius:999px;color:#fff;font-size:.9rem}
+.site-action,.site-action:visited{display:inline-block;background:var(--accent);color:#202022;border:0;border-radius:.45rem;padding:.65rem .9rem;font:700 1rem/1.55 Outfit,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.site-action:hover{background:var(--accent-hover);text-decoration:underline}
+.site-section-title{font:700 clamp(1.55rem,3vw,2rem)/1.16 Outfit,system-ui,sans-serif;letter-spacing:-.025em}
+.site-footer{border-top:1px solid var(--line);max-width:none;margin:0;padding:0}
+.site-footer .shell{padding-block:1.1rem;display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:baseline}
+.site-footer p{margin:0;color:var(--sub);font-size:1rem;text-align:left}
+.site-footer a{color:inherit}
+.site-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.site-card{background:var(--white);border:1px solid var(--line);border-radius:.85rem;padding:clamp(1.15rem,3vw,1.8rem)}
+.site-card p{color:var(--sub);margin:0 0 1rem}
+.site-card h2{margin:0 0 .65rem}
+.site-home{padding-block:2.25rem 3.25rem}
+.portfolio-legacy .wrap{width:min(100% - 2.5rem,66rem);max-width:none;padding:2.25rem 0 3.25rem}
+.portfolio-legacy .wrap h2{font-family:Outfit,system-ui,sans-serif;font-weight:700;letter-spacing:-.025em}
+.portfolio-legacy .cta{background:var(--charcoal);border-radius:.85rem}
+.portfolio-legacy .eng,.portfolio-legacy .stage,.portfolio-legacy .pull{background:var(--white);border:1px solid var(--line);border-radius:.85rem}
+.portfolio-legacy .eng{border-left:.25rem solid var(--accent)}
+.portfolio-legacy .eng p,.portfolio-legacy .eng li,.portfolio-legacy .prin li,.portfolio-legacy .case p,.portfolio-legacy .points li,.portfolio-legacy .stage p{font-size:1rem;color:var(--sub)}
+.portfolio-legacy .contents h2,.portfolio-legacy .case h3,.portfolio-legacy .eng .lbl,.portfolio-legacy .eng .dur,.portfolio-legacy .meta-pill,.portfolio-legacy .tag{font-size:.875rem}
+.portfolio-legacy .fig-grid-2{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.portfolio-legacy .fig-grid-3{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.portfolio-legacy .case,.portfolio-legacy .closing,.portfolio-legacy .intro{border-color:var(--line)}
+@media(max-width:660px){.site-lead{font-size:1.05rem}.site-links{grid-template-columns:1fr}}
+@media print{
+  .site-top,.site-header .site-action{display:none!important}
+  .site-header{color:#222;background:#fff}
+  .site-title,.site-lead,.site-kicker,.site-pill{color:#222}
+  .site-intro{padding-block:1rem}
+  .site-pill{border-color:#aaa}
+  .portfolio-legacy .wrap{width:auto;padding-inline:16mm}
+  .portfolio-legacy .case p,.portfolio-legacy .points li,.portfolio-legacy .stage p{font-size:.85rem}
+}

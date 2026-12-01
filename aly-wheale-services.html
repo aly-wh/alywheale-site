@@ -10,7 +10,7 @@
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -73,7 +73,7 @@
   .header-inner { position: relative; max-width: 880px; margin: 0 auto; }
 
   .header-name {
-    font-family: 'DM Serif Display', serif;
+    font-family: Outfit, system-ui, sans-serif;
     font-size: 3.25rem; color: #fff; line-height: 1.05;
     letter-spacing: -.02em; margin-bottom: .75rem;
   }
@@ -113,7 +113,7 @@
   .intro strong { font-weight: 600; color: var(--sage-600); }
 
   h2.sec {
-    font-family: 'DM Serif Display', serif;
+    font-family: Outfit, system-ui, sans-serif;
     font-size: 1.65rem; margin: 2.5rem 0 1.25rem;
     display: flex; align-items: center; gap: .9rem;
   }
@@ -176,7 +176,7 @@
     color: #fff; padding: 1.8rem 1.9rem;
   }
   .cta h2 {
-    font-family: 'DM Serif Display', serif; font-size: 1.5rem; margin-bottom: .6rem;
+    font-family: Outfit, system-ui, sans-serif; font-size: 1.5rem; margin-bottom: .6rem;
   }
   .cta p { font-size: .92rem; line-height: 1.7; color: rgba(255,255,255,.86); margin-bottom: 1.1rem; max-width: 60ch; }
   .cta a.btn {
@@ -201,34 +201,16 @@
     .wrap, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
   }
 </style>
+<link rel="stylesheet" href="portfolio-style.css?v=1">
 </head>
-<body>
+<body class="portfolio-legacy">
 
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header>
-  <div class="header-band">
-    <div class="header-blob-1" aria-hidden="true"></div>
-    <div class="header-blob-2" aria-hidden="true"></div>
-    <div class="header-inner">
-      <h1 class="header-name">Design consulting</h1>
-      <p class="header-subtitle">For enterprise products that got complicated, and the teams who have to keep shipping them.</p>
-      <div class="chips notranslate" translate="no">
-        <span class="chip">Available from mid-September 2026</span>
-        <span class="chip">20 to 30 hours per week</span>
-        <span class="chip">Remote, US</span>
-      </div>
-    </div>
-  </div>
-  <div class="contact-bar">
-    <div class="contact-inner">
-      <a href="mailto:alywheale@gmail.com">alywheale@gmail.com</a>
+<header class="site-header"><div class="shell"><div class="site-top"><a class="site-wordmark" href="./">Aly Wheale</a><nav class="site-nav" aria-label="Main navigation"><ul><li><a href="aly-wheale-services.html" aria-current="page">Work with me</a></li><li><a href="aly-wheale-cv.html">Résumé</a></li><li><a href="aly-wheale-portfolio.html">Projects</a></li></ul></nav></div><div class="site-intro"><p class="site-kicker">Work with me</p><h1 class="site-title">Design consulting</h1><p class="site-lead">For enterprise products that got complicated, and the teams who have to keep shipping them.</p><div class="site-meta"><span class="site-pill">Available from mid-September 2026</span> <span class="site-pill">20 to 30 hours per week</span> <span class="site-pill">Remote, US</span></div><div class="site-contact"><a href="mailto:alywheale@gmail.com">alywheale@gmail.com</a>
       <a href="tel:2093990400">(209) 399-0400</a>
       <a href="aly-wheale-portfolio.html">Selected work</a>
-      <a href="aly-wheale-cv.html">Resume</a>
-    </div>
-  </div>
-</header>
+      <a href="aly-wheale-cv.html">Resume</a></div></div></div></header>
 
 <main id="main" class="wrap">
 
@@ -333,10 +315,7 @@
 
 </main>
 
-<footer>
-  <div class="footer-rule" aria-hidden="true"></div>
-  <p>Aly Wheale &middot; Greater Boston &middot; <a href="mailto:alywheale@gmail.com">alywheale@gmail.com</a> &middot; <a href="https://alywheale.com">alywheale.com</a></p>
-</footer>
+<footer class="site-footer"><div class="shell"><p>Aly Wheale &middot; Greater Boston &middot; <a href="mailto:alywheale@gmail.com">alywheale@gmail.com</a> &middot; <a href="https://alywheale.com">alywheale.com</a></p></div></footer>
 
 </body>
 </html>

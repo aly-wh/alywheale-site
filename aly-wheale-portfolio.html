@@ -10,7 +10,7 @@
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -93,7 +93,7 @@
   .header-inner { position: relative; max-width: 880px; margin: 0 auto; }
 
   .header-name {
-    font-family: 'DM Serif Display', serif;
+    font-family: Outfit, system-ui, sans-serif;
     font-size: 3.75rem; color: #fff; line-height: 1;
     letter-spacing: -.02em; margin-bottom: .75rem;
   }
@@ -154,7 +154,7 @@
   .contents a:hover { background: rgba(255,255,255,.75); color: var(--sage-600); }
   .contents a:focus-visible { outline: 2px solid var(--sage-600); outline-offset: 1px; }
   .contents .num {
-    font-family: 'DM Serif Display', serif;
+    font-family: Outfit, system-ui, sans-serif;
     color: var(--rose-700); font-size: .95rem; min-width: 1.6rem;
   }
 
@@ -162,12 +162,12 @@
   .case + .case { border-top: 1px solid rgba(147,149,151,.35); margin-top: 3rem; }
 
   .case-num {
-    font-family: 'DM Serif Display', serif;
+    font-family: Outfit, system-ui, sans-serif;
     font-size: 1rem; color: var(--rose-700);
     letter-spacing: .1em; margin-bottom: .5rem;
   }
   .case h2 {
-    font-family: 'DM Serif Display', serif;
+    font-family: Outfit, system-ui, sans-serif;
     font-size: 2.1rem; line-height: 1.2;
     letter-spacing: -.01em; color: var(--text);
     margin-bottom: .75rem;
@@ -242,7 +242,7 @@
   .closing { padding: 3rem 0 0; border-top: 1px solid rgba(147,149,151,.35); margin-top: 3rem; }
   .closing-top { padding: 2rem 0 0; border-top: none; margin-top: 0; }
   .closing h2 {
-    font-family: 'DM Serif Display', serif;
+    font-family: Outfit, system-ui, sans-serif;
     font-size: 1.7rem; margin-bottom: 1rem;
     display: flex; align-items: center; gap: .75rem;
   }
@@ -315,35 +315,15 @@
     .case h2 { font-size: 1.7rem; }
   }
 </style>
+<link rel="stylesheet" href="portfolio-style.css?v=1">
 </head>
-<body>
+<body class="portfolio-legacy">
 
 <a class="skip-link" href="#work">Skip to selected work</a>
-<button class="download-btn" onclick="window.print()">↓ Download PDF</button>
-
-<header>
-  <div class="header-band">
-    <div class="header-blob-1" aria-hidden="true"></div>
-    <div class="header-blob-2" aria-hidden="true"></div>
-    <div class="header-inner">
-      <h1 class="header-name">Selected Work</h1>
-      <p class="header-subtitle">Aly Wheale · Product Design Consultant · Design Systems · Enterprise &amp; Data-Dense Products · AI/ML Tooling</p>
-      <div class="chips notranslate" translate="no">
-        <span class="chip"><span class="chip-icon" aria-hidden="true">◷</span> 11 years in enterprise software</span>
-        <span class="chip"><span class="chip-icon" aria-hidden="true">◎</span> HP · Micro Focus · Smarsh · Soho Squared</span>
-        <span class="chip"><span class="chip-icon" aria-hidden="true">✦</span> Engineer turned designer</span>
-      </div>
-    </div>
-  </div>
-  <div class="contact-bar">
-    <div class="contact-inner">
-      <a href="mailto:alywheale@gmail.com"><span aria-hidden="true">✉</span> alywheale@gmail.com</a>
-      <a href="tel:2093990400"><span aria-hidden="true">☎</span> (209) 399-0400</a>
-      <a href="aly-wheale-services.html"><span aria-hidden="true">◆</span> Work with me</a>
-      <a href="https://alywheale.com"><span aria-hidden="true">↗</span> alywheale.com</a>
-    </div>
-  </div>
-</header>
+<header class="site-header"><div class="shell"><div class="site-top"><a class="site-wordmark" href="./">Aly Wheale</a><nav class="site-nav" aria-label="Main navigation"><ul><li><a href="aly-wheale-services.html">Work with me</a></li><li><a href="aly-wheale-cv.html">Résumé</a></li><li><a href="aly-wheale-portfolio.html" aria-current="page">Projects</a></li></ul></nav></div><div class="site-intro"><p class="site-kicker">Projects</p><h1 class="site-title">Selected Work</h1><p class="site-lead">Aly Wheale · Product Design Consultant · Design Systems · Enterprise &amp; Data-Dense Products · AI/ML Tooling</p><div class="site-meta"><span class="site-pill">11 years in enterprise software</span> <span class="site-pill">HP · Micro Focus · Smarsh · Soho Squared</span> <span class="site-pill">Engineer turned designer</span></div><div class="site-contact"><a href="mailto:alywheale@gmail.com">alywheale@gmail.com</a>
+      <a href="tel:2093990400">(209) 399-0400</a>
+      <a href="aly-wheale-services.html">Work with me</a>
+      <a href="https://alywheale.com">alywheale.com</a> <button class="site-action" type="button" onclick="window.print()">Download portfolio PDF</button></div></div></div></header>
 
 <div class="wrap">
 
@@ -806,10 +786,7 @@
 
 </div>
 
-<footer>
-  <div class="footer-rule" aria-hidden="true"></div>
-  <p>Aly Wheale · alywheale@gmail.com · (209) 399-0400 · alywheale.com · Greater Boston, MA · available from mid-September 2026</p>
-</footer>
+<footer class="site-footer"><div class="shell"><p>Aly Wheale · alywheale@gmail.com · (209) 399-0400 · alywheale.com · Greater Boston, MA · available from mid-September 2026</p></div></footer>
 
 </body>
 </html>

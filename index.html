@@ -11,100 +11,22 @@
 <meta property="og:url" content="https://alywheale.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --ink: #000000;
-    --paper: #ffffff;
-    --marker: #f5df4d;
-    --marker-2: #e8ce2b;
-    --pad-left: clamp(24px, 21vw, 420px);
-    --pad-top: clamp(40px, 7vh, 90px);
-  }
-
-  * { box-sizing: border-box; }
-
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--paper);
-    color: var(--ink);
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-  }
-
-  body {
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-    min-height: 100vh;
-    padding: var(--pad-top) 24px 64px var(--pad-left);
-  }
-
-  h1 {
-    margin: 0 0 clamp(28px, 4vh, 52px) 0;
-    font-size: clamp(44px, 6.4vw, 88px);
-    font-weight: 300;
-    line-height: 1;
-    letter-spacing: -0.015em;
-  }
-
-  h1 span {
-    display: inline-block;
-    background: var(--ink);
-    color: var(--paper);
-    padding: 0.09em 0.10em 0.13em;
-  }
-
-  nav ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: clamp(16px, 2.4vh, 30px);
-  }
-
-  nav a {
-    display: inline-block;
-    background: var(--marker);
-    color: var(--ink);
-    text-decoration: none;
-    font-size: clamp(22px, 2.9vw, 40px);
-    font-weight: 700;
-    line-height: 1.12;
-    letter-spacing: -0.01em;
-    padding: 0.06em 0.14em 0.10em;
-    transition: background 120ms ease, transform 120ms ease;
-  }
-
-  nav a:hover,
-  nav a:focus-visible {
-    background: var(--marker-2);
-    transform: translateX(3px);
-  }
-
-  nav a:focus-visible {
-    outline: 3px solid var(--ink);
-    outline-offset: 3px;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    nav a { transition: none; }
-    nav a:hover, nav a:focus-visible { transform: none; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="portfolio-style.css?v=1">
 </head>
 
 <body>
-  <h1><span>Aly&nbsp;W.</span></h1>
-
-  <nav aria-label="Main">
-    <ul>
-      <li><a href="aly-wheale-services.html">Work with me</a></li>
-      <li><a href="aly-wheale-cv.html">Resume</a></li>
-      <li><a href="aly-wheale-portfolio.html">Projects</a></li>
-      <li><a href="mailto:alywheale@gmail.com">Email</a></li>
-    </ul>
-  </nav>
+<header class="site-header"><div class="shell">
+<div class="site-top"><a class="site-wordmark" href="./" aria-current="page">Aly Wheale</a><nav class="site-nav" aria-label="Main navigation"><ul><li><a href="aly-wheale-services.html">Work with me</a></li><li><a href="aly-wheale-cv.html">Résumé</a></li><li><a href="aly-wheale-portfolio.html">Projects</a></li></ul></nav></div>
+<div class="site-intro"><p class="site-kicker">Portfolio</p><h1 class="site-title">Aly Wheale</h1><p class="site-lead">Product designer with a background in enterprise software, design systems, and complex workflows.</p></div>
+</div></header>
+<main class="shell site-home">
+<div class="site-links">
+<section class="site-card"><h2 class="site-section-title">Work with me</h2><p>Design audits, discovery, and hands-on consulting for enterprise products.</p><a class="site-action" href="aly-wheale-services.html">Explore consulting</a></section>
+<section class="site-card"><h2 class="site-section-title">Résumé</h2><p>Experience in UX and product design, client communication, and administrative coordination.</p><a class="site-action" href="aly-wheale-cv.html">View résumé options</a></section>
+<section class="site-card"><h2 class="site-section-title">Projects</h2><p>Selected case studies in design systems, enterprise search, and machine-learning tools.</p><a class="site-action" href="aly-wheale-portfolio.html">See selected work</a></section>
+</div>
+</main>
+<footer class="site-footer"><div class="shell"><p><strong>Get in touch</strong></p><a href="mailto:alywheale@gmail.com">Email</a></div></footer>
 </body>
 </html>
